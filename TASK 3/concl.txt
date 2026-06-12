@@ -1,0 +1,11 @@
+1. K-Means assumes clusters are roughly spherical. Therefore it struggles on moon-shaped datasets.
+
+2. Agglomerative Clustering handles curved structures better than K-Means.
+
+3. DBSCAN is density-based and usually performs best on non-spherical datasets.
+
+4. The K-Distance Graph helps select a suitable epsilon value for DBSCAN.
+
+5. Silhouette Scores provide a quantitative way to compare clustering quality.
+
+6. For moon-shaped datasets, DBSCAN generally identifies the true cluster structure more accurately than K-Means.
